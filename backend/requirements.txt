@@ -1,0 +1,40 @@
+# Web framework
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Async tasks
+celery[redis]
+redis
+
+# Database
+sqlalchemy
+psycopg2-binary
+alembic
+
+# Config & security
+pydantic-settings
+cryptography
+
+# RAG
+chromadb
+
+# Templates
+jinja2
+
+# HTTP client
+httpx
+
+# LLM provider SDKs
+openai
+anthropic
+
+# Audio processing
+pedalboard
+librosa
+soundfile
+numpy
+scipy
+
+# MCP
+mcp
